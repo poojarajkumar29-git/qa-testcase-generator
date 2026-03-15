@@ -1,4 +1,4 @@
-# Environment - contains secrets, never commit this
+# Environment files — contain secrets, never commit
 .env
 
 # Virtual environments
@@ -7,7 +7,7 @@
 venv/
 env/
 
-# Generated output files
+# Generated output
 output/
 
 # Python cache
